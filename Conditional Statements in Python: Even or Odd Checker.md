@@ -24,3 +24,4 @@ else:
 <img width="637" height="101" alt="image" src="https://github.com/user-attachments/assets/44bd8ffa-b9d4-4f63-843b-f4ed168fc0bc" />
 
 ## Result
+Thus, the Python program to evaluate and print the results of boolean and arithmetic expressions involving True and False was executed successfully and the output was verified.
